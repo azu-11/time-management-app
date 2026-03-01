@@ -1,0 +1,24 @@
+/* src/pages/CalendarView.css */
+.task-item.in-progress {
+  opacity: 0.8;
+  border: 2px dashed #3498db;
+}
+
+.task-status {
+  font-size: 0.6rem;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+/* src/pages/TaskSummary.css */
+.task-card.in-progress {
+  opacity: 0.8;
+  border-left: 4px dashed #3498db;
+}
+
+.task-status {
+  padding: 2px 8px;
+  border-radius: 12px;
+  background-color: #ecf0f1;
+  font-size: 0.7rem;
+}
